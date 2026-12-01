@@ -20,6 +20,7 @@ const OFFLINE = [
   ['verify-client.mjs', '客户端卡片接线（slot 注册 / label / 首帧渲染）'],
   ['verify-client-render.mjs', '客户端卡片渲染（各数据形态 / 边界 / 不抛错）'],
   ['verify-pool.mjs', '账号池行为（选号 / 冷却 / 持久化 / 快照脱敏）'],
+  ['verify-pool-live.mjs', '账号池集成（开池后真实请求走池里的号）'],
   ['verify-modules.mjs', '模块单元测试（上下文长度 / Token / 协议解析）'],
   ['verify-continuation.mjs', '续接判断逻辑'],
 ]
