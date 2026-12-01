@@ -15,6 +15,7 @@ const here = dirname(fileURLToPath(import.meta.url))
 
 /** 离线套件：不碰上游，随时可跑。 */
 const OFFLINE = [
+  ['verify-goal.mjs', '目标验收（九项功能的实现与验证证据）'],
   ['verify-wiring.mjs', '接线审计（九个功能是否真接入执行路径）'],
   ['verify-editions.mjs', '国内版 / 国际版域名路由'],
   ['verify-client.mjs', '客户端卡片接线（slot 注册 / label / 首帧渲染）'],
@@ -68,12 +69,15 @@ for (const [file, title] of suites) {
   const explicitFailures = out.split('\n').filter(line => /^FAIL\s/.test(line))
   const summary = /(\d+) PASS \/ (\d+) FAIL/.exec(out)
   const summaryFailed = summary !== null && Number(summary[2]) > 0
+  // 目标验收脚本用中文计数：「=== 验收结果: 48 项通过 / 0 项失败 ===」
+  const goalSummary = /(\d+) 项通过 \/ (\d+) 项失败/.exec(out)
+  const goalFailed = goalSummary !== null && Number(goalSummary[2]) > 0
   const positive = /ALL CHECKS PASSED|工具调用: YES|文件真的被写入: YES|附件上传: YES/.test(out)
     || (summary !== null && Number(summary[2]) === 0)
-    // 部分套件用「=== 结果: N PASS / 0 FAIL ===」结尾。
+    || (goalSummary !== null && Number(goalSummary[2]) === 0)
     || /=== 结果: \d+ PASS \/ 0 FAIL ===/.test(out)
 
-  const ok = explicitFailures.length === 0 && !summaryFailed && positive
+  const ok = explicitFailures.length === 0 && !summaryFailed && !goalFailed && positive
   if (ok) {
     console.log('PASS')
   } else {
