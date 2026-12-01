@@ -1,0 +1,66 @@
+{
+  "name": "dsh-connect-tabbit",
+  "version": "0.2.0",
+  "private": false,
+  "displayName": "dsh-connect-tabbit",
+  "description": "把本机已登录的 Tabbit 模型接入 DeepSeek Harness：复用 Tabbit 浏览器登录态，按上游模型目录自动列出全部模型与积分倍率，并提供只读的积分用量读数。",
+  "type": "module",
+  "license": "MIT",
+  "author": "dsh-connect-tabbit contributors",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "tabbit",
+    "model-provider"
+  ],
+  "main": "index.js",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./client": "./client/client.js"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "locale",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "verify.mjs",
+    "client"
+  ],
+  "scripts": {
+    "check:pii": "node scripts/check-pii.mjs",
+    "verify": "node verify.mjs"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/99kevindk/dsh-connect-tabbit.git"
+  },
+  "homepage": "https://github.com/99kevindk/dsh-connect-tabbit#readme",
+  "bugs": {
+    "url": "https://github.com/99kevindk/dsh-connect-tabbit/issues"
+  }
+}

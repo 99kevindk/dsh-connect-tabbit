@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "dsh-connect-tabbit",
+    "description": "Connects the Tabbit models signed in on this machine to DeepSeek Harness. Reuses the Tabbit browser session, so no API key or OAuth is needed; lists all 25 upstream models (Default, GLM-5.4, Qwen4-Max, Kimi-K3.1-Pro, Hy4, DeepSeek-V4.1-Flash and more) with each model's credit multiplier (x0 is marked free); reasoning streams as its own block, kept separate from the reply; and shows a read-only usage reading (membership tier, percentage used this cycle, billing period). Open Settings then dsh-connect-tabbit for status, and pick a Tabbit model in the model selector to chat. Credentials are read-only and never written or uploaded. Tool calls and image upload are not sent.",
+    "detail": "docs/DETAIL.md"
+  }
+}

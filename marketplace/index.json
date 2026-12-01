@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "dsh-connect-tabbit",
+    "en": "dsh-connect-tabbit"
+  },
+  "plugins": [
+    {
+      "name": "dsh-connect-tabbit",
+      "title": {
+        "zh": "dsh-connect-tabbit",
+        "en": "dsh-connect-tabbit"
+      },
+      "description": {
+        "zh": "把本机已登录的 Tabbit 模型接入 DeepSeek Harness。复用 Tabbit 浏览器登录态，无需 API key；按上游目录列出全部 25 个模型并标注积分倍率；思考过程作为独立推理块；提供只读积分用量读数。",
+        "en": "Connects the Tabbit models signed in on this machine to DeepSeek Harness. Reuses the Tabbit browser session with no API key; lists all 25 upstream models with credit multipliers; reasoning streams as its own block; shows a read-only usage reading."
+      },
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["dsh-plugin", "deepseek-harness", "tabbit", "model-provider"],
+      "repository": "https://github.com/99kevindk/dsh-connect-tabbit",
+      "source": {
+        "kind": "github",
+        "repo": "99kevindk/dsh-connect-tabbit"
+      }
+    }
+  ]
+}

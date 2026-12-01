@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="dsh-connect-tabbit feature overview">
+  <defs>
+    <linearGradient id="ov-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B1209"/>
+      <stop offset="100%" stop-color="#2C1B0C"/>
+    </linearGradient>
+    <linearGradient id="ov-warm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFB56B"/>
+      <stop offset="100%" stop-color="#F07B2E"/>
+    </linearGradient>
+    <linearGradient id="ov-deep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E8611C"/>
+      <stop offset="100%" stop-color="#C94A0F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="300" fill="url(#ov-bg)"/>
+
+  <!-- 左：Tabbit 侧 -->
+  <g>
+    <circle cx="96" cy="150" r="30" fill="none" stroke="url(#ov-deep)" stroke-width="6"/>
+    <circle cx="130" cy="150" r="30" fill="none" stroke="url(#ov-warm)" stroke-width="6" opacity="0.95"/>
+    <path d="M110 129 A30 30 0 0 0 110 171" fill="none" stroke="url(#ov-deep)" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- 中间箭头 -->
+  <g stroke="url(#ov-warm)" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M186 150 H254"/>
+    <path d="M242 140 L254 150 L242 160"/>
+  </g>
+
+  <!-- 右：DSH 模型选择器示意 -->
+  <g>
+    <rect x="300" y="46" width="292" height="208" rx="12" fill="#160F08" stroke="#4A3018" stroke-width="1.5"/>
+
+    <!-- 标题栏 -->
+    <rect x="300" y="46" width="292" height="34" rx="12" fill="#241608"/>
+    <rect x="300" y="68" width="292" height="12" fill="#241608"/>
+    <circle cx="320" cy="63" r="4" fill="#F07B2E"/>
+    <rect x="334" y="59" width="96" height="8" rx="4" fill="#5A3A1E"/>
+
+    <!-- 模型行 -->
+    <g>
+      <!-- 行 1 -->
+      <rect x="316" y="94" width="260" height="30" rx="7" fill="#2A1A0C"/>
+      <rect x="326" y="103" width="12" height="12" rx="3" fill="url(#ov-warm)"/>
+      <rect x="348" y="104" width="82" height="9" rx="4.5" fill="#B98A5E"/>
+      <rect x="446" y="103" width="30" height="11" rx="5.5" fill="#3D2610"/>
+      <rect x="486" y="104" width="58" height="9" rx="4.5" fill="#5A3A1E"/>
+
+      <!-- 行 2 -->
+      <rect x="316" y="130" width="260" height="30" rx="7" fill="#2A1A0C"/>
+      <rect x="326" y="139" width="12" height="12" rx="3" fill="#8B6034"/>
+      <rect x="348" y="140" width="104" height="9" rx="4.5" fill="#B98A5E"/>
+      <rect x="446" y="139" width="26" height="11" rx="5.5" fill="#3D2610"/>
+      <rect x="482" y="140" width="62" height="9" rx="4.5" fill="#5A3A1E"/>
+
+      <!-- 行 3 -->
+      <rect x="316" y="166" width="260" height="30" rx="7" fill="#2A1A0C"/>
+      <rect x="326" y="175" width="12" height="12" rx="3" fill="#8B6034"/>
+      <rect x="348" y="176" width="70" height="9" rx="4.5" fill="#B98A5E"/>
+      <rect x="446" y="175" width="34" height="11" rx="5.5" fill="#3D2610"/>
+      <rect x="490" y="176" width="54" height="9" rx="4.5" fill="#5A3A1E"/>
+
+      <!-- 行 4 -->
+      <rect x="316" y="202" width="260" height="30" rx="7" fill="#2A1A0C"/>
+      <rect x="326" y="211" width="12" height="12" rx="3" fill="#8B6034"/>
+      <rect x="348" y="212" width="92" height="9" rx="4.5" fill="#B98A5E"/>
+      <rect x="446" y="211" width="22" height="11" rx="5.5" fill="#3D2610"/>
+      <rect x="478" y="212" width="66" height="9" rx="4.5" fill="#5A3A1E"/>
+    </g>
+  </g>
+</svg>

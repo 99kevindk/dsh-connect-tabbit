@@ -1,0 +1,6 @@
+# Register the Tabbit provider without changing the profile's default model.
+# The plugin reuses the Tabbit browser's existing sign-in; no separate OAuth
+# flow is started.
+- insert:
+    - id: dsh-connect-tabbit
+      name: dsh-connect-tabbit

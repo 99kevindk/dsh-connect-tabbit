@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "dsh-connect-tabbit",
+    "description": "把本机已登录的 Tabbit 模型接入 DeepSeek Harness。复用 Tabbit 浏览器登录态，不需要 API key 或 OAuth；按上游目录列出全部 25 个模型（Default、GLM-5.4、Qwen4-Max、Kimi-K3.1-Pro、Hy4、DeepSeek-V4.1-Flash 等）并标注各自的积分倍率（×0 标为免费）；思考过程作为独立推理块流入，不与正文混淆；提供只读的积分用量读数（会员档位、本期已用百分比、计费周期）。在「设置 → dsh-connect-tabbit」查看状态，在模型选择器里选 Tabbit 模型即可对话。只读凭据，从不写入或上传 token。不下发工具调用，也不上传图片。",
+    "detail": "docs/DETAIL.md"
+  }
+}

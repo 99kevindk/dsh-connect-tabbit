@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="dsh-connect-tabbit">
+  <!-- 主体：两个互锁的链环 = 「连接」。不画背景磁贴，Plugin Manager 自己画。 -->
+  <defs>
+    <linearGradient id="tb-link-a" x1="10" y1="8" x2="19" y2="21">
+      <stop offset="0%" stop-color="#FFB56B"/>
+      <stop offset="100%" stop-color="#F07B2E"/>
+    </linearGradient>
+    <linearGradient id="tb-link-b" x1="17" y1="22" x2="26" y2="9">
+      <stop offset="0%" stop-color="#E8611C"/>
+      <stop offset="100%" stop-color="#C94A0F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 后环 -->
+  <circle cx="14.5" cy="14.5" r="6.5" fill="none" stroke="url(#tb-link-b)" stroke-width="3"/>
+  <!-- 前环 -->
+  <circle cx="21.5" cy="21.5" r="6.5" fill="none" stroke="url(#tb-link-a)" stroke-width="3"/>
+  <!-- 补一小段后环压在交叉点上，制造真实的互锁穿插 -->
+  <path d="M16.72 20.61 A6.5 6.5 0 0 1 13.37 20.90"
+        fill="none" stroke="url(#tb-link-b)" stroke-width="3" stroke-linecap="round"/>
+</svg>
