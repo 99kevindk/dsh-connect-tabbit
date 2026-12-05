@@ -33,6 +33,13 @@
   逐一断言不抛错且输出含预期文本。
 - 测试套件增至 12 套。
 
+## [0.2.1] - 2026-12-04
+
+### 修复
+
+- **cookie-db 凭据静默变乱码**：Tabbit 新版用 Chromium App-Bound 加密 cookie，AES-GCM 的 authTag 校验仍能通过，但解出的是二进制封装，`,toString('utf8')` 得到含 U+FFFD（65533）的废值。原代码不校验就去请求，表现为「已登录、模型 (0)、目录报 Cannot convert argument to a ByteString ... 65533 > 255」。现在 `readFromCookieDb` 在返回前校验凭据必须是纯可见 ASCII，不合格就抛错，由 `resolveTabbitCredential` 自动回落到官方 `tabbit-cli` 路径。
+- 该问题同时会污染账号池（显示 `cookie-db-<乱码>`），修复后账号池不再写入无效凭据。
+
 ## [0.2.0] - 2026-12-01
 
 对齐 `maoyaoweii/dsh-connect-tabbit` 的能力面，新增：
